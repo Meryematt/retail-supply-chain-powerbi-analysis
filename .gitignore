@@ -236,3 +236,6 @@ desktop.ini
 # Power BI project local files
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
+
+# Raw source data
+data/raw/*.csv
